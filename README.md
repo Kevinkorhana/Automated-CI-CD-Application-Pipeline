@@ -1,2 +1,3 @@
-# Final Project: Automated CI/CD Application Pipeline
-Proyek ini mengimplementasikan jalur pipa CI/CD otomatis menggunakan GitHub Actions untuk linting dan pengujian, serta OpenShift Pipelines (Tekton) untuk deployment.
+# ci-cd-final-project
+
+This repository is for the Automated CI/CD Application Pipeline final project.
